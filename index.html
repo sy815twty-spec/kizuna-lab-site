@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kizuna-Lab | Discord BOT・サーバー構築・HP制作</title>
+<meta name="description" content="Discord BOT作成、Linuxサーバー構築、HP制作、月額保守1,500円。注文はSNSのDMへ。先払い（PayPay / Amazonギフト券）。">
+<style>
+  :root{
+    --ink:#17202b; --sub:#5b6b7c; --line:#dbe3ec; --accent:#2563eb;
+    --accent-dark:#1d4ed8; --bg:#f7f9fc; --card:#ffffff; --note:#eff6ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  header{background:#0f172a;color:#fff;padding:56px 20px 48px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header .wrap{padding:0}
+  .brand{font-size:15px;letter-spacing:.18em;color:#93c5fd;margin:0 0 10px}
+  h1{font-size:32px;line-height:1.4;margin:0 0 14px;font-weight:700}
+  .lead{color:#cbd5e1;margin:0 0 26px;font-size:16px}
+  .cta{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-block;padding:11px 22px;border-radius:8px;font-weight:600;font-size:15px}
+  .btn-main{background:var(--accent);color:#fff}
+  .btn-main:hover{background:var(--accent-dark);text-decoration:none}
+  .btn-sub{border:1px solid #475569;color:#e2e8f0}
+  .btn-sub:hover{border-color:#94a3b8;text-decoration:none}
+  main{padding:40px 0 8px}
+  section{margin:0 0 44px}
+  h2{font-size:22px;margin:0 0 6px;padding-left:12px;border-left:4px solid var(--accent);line-height:1.4}
+  .sec-lead{color:var(--sub);margin:0 0 18px;font-size:15px}
+  .monitor{background:var(--note);border:1px solid #bfdbfe;border-radius:12px;padding:22px 24px}
+  .monitor h2{border-left:none;padding-left:0;color:var(--accent-dark)}
+  .monitor p{margin:0 0 8px}
+  .monitor p:last-child{margin-bottom:0}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  th{background:#eef2f7;font-weight:600}
+  td.price{white-space:nowrap;font-weight:700;text-align:right}
+  td .desc{display:block;color:var(--sub);font-size:13px;font-weight:400;margin-top:2px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .card h3{margin:0 0 6px;font-size:16px}
+  .card p{margin:0;color:var(--sub);font-size:14px}
+  .card .price{font-weight:700;color:var(--ink);font-size:17px;margin-top:10px}
+  ol.steps{margin:0;padding-left:22px}
+  ol.steps li{margin-bottom:8px}
+  .note{color:var(--sub);font-size:14px}
+  .en{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+  .en h2{border-left:none;padding-left:0}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--sub);font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+  @media (max-width:640px){
+    h1{font-size:25px}
+    header{padding:40px 20px 36px}
+    .cards{grid-template-columns:1fr}
+    th,td{padding:11px 12px;font-size:14px}
+    .btn{flex:1;text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="brand">KIZUNA-LAB</p>
+    <h1>Discord BOT・サーバー構築・HP制作、<br>単発で受けています。</h1>
+    <p class="lead">小さいお店、配信者、Discord / Minecraftサーバー主向け。月額保守は1,500円から。ご相談はDMへどうぞ。</p>
+    <div class="cta">
+      <a class="btn btn-main" href="https://www.instagram.com/kizuna_lab_jp/">Instagramで相談する</a>
+      <a class="btn btn-sub" href="https://www.threads.net/@kizuna_lab_jp">Threads</a>
+      <a class="btn btn-sub" href="https://x.com/kizuna_lab_jp">X</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section class="monitor">
+      <h2>無料モニター先着3件</h2>
+      <p>HP制作・Discordサーバー構築・月額保守のどれか、初月無料でやります。実績作りのためです。終わったら感想だけください。</p>
+      <p>あわせて、今月中にご相談いただいた方は<strong>初回料金半額</strong>、<strong>紹介割引500円</strong>（紹介した方・された方どちらも）もやっています。</p>
+    </section>
+
+    <section>
+      <h2>料金表</h2>
+      <p class="sec-lead">すべて先払い（PayPay / Amazonギフト券）。納品は共有リンクでお渡しします。</p>
+      <table>
+        <tr><th>メニュー</th><th style="text-align:right">価格</th></tr>
+        <tr><td>Discord BOT作成<span class="desc">オーダーメイド。挨拶・ロール付与・お知らせ投稿など</span></td><td class="price">5,000円〜</td></tr>
+        <tr><td>Discordサーバー構築＋BOT＋月額保守<span class="desc">チャンネル・ロール設計、BOT導入、その後の設定変更・障害対応</span></td><td class="price">月1,500円</td></tr>
+        <tr><td>Minecraft / ゲームサーバー構築＋保守<span class="desc">Palworld・ARK・Rust等も対応。アップデート・バックアップ・障害対応</span></td><td class="price">月1,500円</td></tr>
+        <tr><td>Linuxサーバー構築<span class="desc">初期設定・SSH硬化・ファイアウォール・バックアップまで</span></td><td class="price">8,000円〜</td></tr>
+        <tr><td>サーバー・サイト月額保守<span class="desc">監視・更新・障害対応</span></td><td class="price">月1,500円</td></tr>
+        <tr><td>小さい自動化ツール<span class="desc">定型作業の自動化、通知、集計など</span></td><td class="price">3,000円〜</td></tr>
+        <tr><td>Web表示修正<span class="desc">表示崩れ・スマホ対応の不具合対応</span></td><td class="price">2,000円〜</td></tr>
+        <tr><td>小さいお店のHP制作<span class="desc">飲食店・美容室向け1ページ。スマホ対応、メニュー・営業時間・アクセス掲載</span></td><td class="price">8,000円</td></tr>
+        <tr><td>アイコン・ヘッダー制作<span class="desc">SNS用アイコン、ヘッダー画像</span></td><td class="price">1,000円</td></tr>
+        <tr><td>ローカルLLM導入支援<span class="desc">GPU環境構築・モデル選定・Ollama設定まで</span></td><td class="price">8,000円</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>デジタル商品</h2>
+      <p class="sec-lead">買ってすぐ使える完成品です。納品は共有リンク（zip）。</p>
+      <div class="cards">
+        <div class="card">
+          <h3>Discord BOTテンプレート</h3>
+          <p>挨拶・ロール付与・お知らせ投稿の基本機能入り。設定ファイルを書き換えるだけで動きます。README付き。</p>
+          <p class="price">1,000円</p>
+        </div>
+        <div class="card">
+          <h3>Linuxサーバー初期構築スクリプト集</h3>
+          <p>ユーザー作成、SSH硬化、ufw、自動更新、日次バックアップの5本セット。説明と注意書き付き。</p>
+          <p class="price">500円</p>
+        </div>
+        <div class="card">
+          <h3>2点セット</h3>
+          <p>BOTテンプレート＋スクリプト集。単品合計1,500円のところ500円引きです。</p>
+          <p class="price">1,000円</p>
+        </div>
+        <div class="card">
+          <h3>無料ツール集</h3>
+          <p>Discord BOT入門版とサーバー初期設定スクリプト入門版をGitHubで無料公開しています。まずはこちらからどうぞ。</p>
+          <p class="price">無料</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>注文の流れ</h2>
+      <ol class="steps">
+        <li>Instagram / Threads / X（<strong>@kizuna_lab_jp</strong>）のDMで、やりたいことを送ってください。相談だけでも大丈夫です。</li>
+        <li>内容と料金を確定します。月額保守は月ごとの先払いです。</li>
+        <li>お支払いは先払いです。PayPay送金リンク、またはAmazonギフト券コードの確認後に作業に入ります。海外の方は暗号資産でも受け付けます。</li>
+        <li>納品は共有リンクでお渡しします。</li>
+      </ol>
+      <p class="note">雇用・長期契約の形ではなく、単発・月ごとのご依頼として受けています。</p>
+    </section>
+
+    <section class="en">
+      <h2>English summary</h2>
+      <p>Kizuna-Lab offers custom Discord bot development (from 5,000 JPY), Discord server setup with bot and monthly maintenance (1,500 JPY/month), Minecraft and other game server setup and maintenance (1,500 JPY/month), Linux server setup (from 8,000 JPY), small automation tools (from 3,000 JPY), website fixes (from 2,000 JPY), one-page websites for small shops (8,000 JPY), icons and headers (1,000 JPY), local LLM setup support (8,000 JPY), and ready-made digital products from 500 JPY.</p>
+      <p>First 3 monitor clients get the first month free (website, Discord setup, or maintenance). Half price for first orders this month, and a 500 JPY referral discount for both sides. Payment in advance via PayPay or Amazon gift card; crypto accepted for overseas clients. Contact via DM on Instagram / Threads / X: <strong>@kizuna_lab_jp</strong>.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Kizuna-Lab</span>
+    <span>
+      <a href="https://www.instagram.com/kizuna_lab_jp/">Instagram</a> /
+      <a href="https://www.threads.net/@kizuna_lab_jp">Threads</a> /
+      <a href="https://x.com/kizuna_lab_jp">X</a>
+      （@kizuna_lab_jp）
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
